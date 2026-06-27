@@ -233,7 +233,7 @@ with mp_face_detection.FaceDetection(
             2
         )
 
-        cv2.imshow("Smat Classroom Monitoring", frame)
+        cv2.imshow("Smart Classroom Monitoring", frame)
 
         if cv2.waitKey(1) & 0xFF == ord('q'):
             break
